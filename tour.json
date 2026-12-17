@@ -1,0 +1,356 @@
+{
+  "default": {
+    "firstScene": "1",
+    "autoLoad": true,
+    "sceneFadeDuration": 600,
+    "hotSpotDebug": false,
+    "backgroundColor": [0, 0, 0],
+    "showFullscreenCtrl": true,
+    "showZoomCtrl": true,
+    "mouseZoom": true,
+    "keyboardZoom": true,
+    "compass": false
+  },
+  "scenes": {
+    "1": {
+      "title": "Spot 1",
+      "type": "equirectangular",
+      "panorama": "images/1.jpg",
+      "haov": 230.5,
+      "vaov": 38.1,
+      "vOffset": 0,
+      "minYaw": -115.2,
+      "maxYaw": 115.2,
+      "minPitch": -12,
+      "maxPitch": 12,
+      "pitch": 0,
+      "yaw": 44,
+      "hfov": 56,
+      "minHfov": 32,
+      "maxHfov": 80,
+      "backgroundColor": [0, 0, 0],
+      "hotSpots": [
+        {
+          "pitch": -7.5,
+          "yaw": 44,
+          "type": "scene",
+          "text": "Forward to Spot 2",
+          "sceneId": "2",
+          "targetYaw": 3,
+          "targetPitch": 0,
+          "cssClass": "sv-hotspot sv-forward"
+        }
+      ]
+    },
+    "2": {
+      "title": "Spot 2",
+      "type": "equirectangular",
+      "panorama": "images/2.jpg",
+      "haov": 159.1,
+      "vaov": 47.2,
+      "vOffset": 0,
+      "minYaw": -79.6,
+      "maxYaw": 79.6,
+      "minPitch": -16,
+      "maxPitch": 16,
+      "pitch": 0,
+      "yaw": 3,
+      "hfov": 64,
+      "minHfov": 32,
+      "maxHfov": 82,
+      "backgroundColor": [0, 0, 0],
+      "hotSpots": [
+        {
+          "pitch": -8,
+          "yaw": 3,
+          "type": "scene",
+          "text": "Forward to Spot 3",
+          "sceneId": "3",
+          "targetYaw": 2,
+          "targetPitch": 0,
+          "cssClass": "sv-hotspot sv-forward"
+        },
+        {
+          "pitch": -16,
+          "yaw": 3,
+          "type": "scene",
+          "text": "Back to Spot 1",
+          "sceneId": "1",
+          "targetYaw": 44,
+          "targetPitch": 0,
+          "cssClass": "sv-hotspot sv-backward"
+        }
+      ]
+    },
+    "3": {
+      "title": "Spot 3",
+      "type": "equirectangular",
+      "panorama": "images/3.jpg",
+      "haov": 162.3,
+      "vaov": 47.9,
+      "vOffset": 0,
+      "minYaw": -81.2,
+      "maxYaw": 81.2,
+      "minPitch": -16,
+      "maxPitch": 16,
+      "pitch": 0,
+      "yaw": 2,
+      "hfov": 64,
+      "minHfov": 32,
+      "maxHfov": 82,
+      "backgroundColor": [0, 0, 0],
+      "hotSpots": [
+        {
+          "pitch": -8,
+          "yaw": 2,
+          "type": "scene",
+          "text": "Forward to Spot 4",
+          "sceneId": "4",
+          "targetYaw": -9,
+          "targetPitch": 0,
+          "cssClass": "sv-hotspot sv-forward"
+        },
+        {
+          "pitch": -16,
+          "yaw": 2,
+          "type": "scene",
+          "text": "Back to Spot 2",
+          "sceneId": "2",
+          "targetYaw": 3,
+          "targetPitch": 0,
+          "cssClass": "sv-hotspot sv-backward"
+        }
+      ]
+    },
+    "4": {
+      "title": "Spot 4",
+      "type": "equirectangular",
+      "panorama": "images/4.jpg",
+      "haov": 177.0,
+      "vaov": 47.9,
+      "vOffset": 0,
+      "minYaw": -88.5,
+      "maxYaw": 88.5,
+      "minPitch": -16,
+      "maxPitch": 16,
+      "pitch": 0,
+      "yaw": -9,
+      "hfov": 64,
+      "minHfov": 32,
+      "maxHfov": 82,
+      "backgroundColor": [0, 0, 0],
+      "hotSpots": [
+        {
+          "pitch": -8,
+          "yaw": -9,
+          "type": "scene",
+          "text": "Forward to Spot 5",
+          "sceneId": "5",
+          "targetYaw": -9,
+          "targetPitch": 0,
+          "cssClass": "sv-hotspot sv-forward"
+        },
+        {
+          "pitch": -16,
+          "yaw": -9,
+          "type": "scene",
+          "text": "Back to Spot 3",
+          "sceneId": "3",
+          "targetYaw": 2,
+          "targetPitch": 0,
+          "cssClass": "sv-hotspot sv-backward"
+        }
+      ]
+    },
+    "5": {
+      "title": "Spot 5",
+      "type": "equirectangular",
+      "panorama": "images/5.jpg",
+      "haov": 184.1,
+      "vaov": 45.4,
+      "vOffset": 0,
+      "minYaw": -92.0,
+      "maxYaw": 92.0,
+      "minPitch": -15,
+      "maxPitch": 15,
+      "pitch": 0,
+      "yaw": -9,
+      "hfov": 62,
+      "minHfov": 32,
+      "maxHfov": 82,
+      "backgroundColor": [0, 0, 0],
+      "hotSpots": [
+        {
+          "pitch": -8,
+          "yaw": -9,
+          "type": "scene",
+          "text": "Forward to Spot 6",
+          "sceneId": "6",
+          "targetYaw": 0,
+          "targetPitch": 0,
+          "cssClass": "sv-hotspot sv-forward"
+        },
+        {
+          "pitch": -15.5,
+          "yaw": -9,
+          "type": "scene",
+          "text": "Back to Spot 4",
+          "sceneId": "4",
+          "targetYaw": -9,
+          "targetPitch": 0,
+          "cssClass": "sv-hotspot sv-backward"
+        }
+      ]
+    },
+    "6": {
+      "title": "Spot 6",
+      "type": "equirectangular",
+      "panorama": "images/6.jpg",
+      "haov": 175.5,
+      "vaov": 50.9,
+      "vOffset": 0,
+      "minYaw": -87.8,
+      "maxYaw": 87.8,
+      "minPitch": -17,
+      "maxPitch": 17,
+      "pitch": 0,
+      "yaw": 0,
+      "hfov": 66,
+      "minHfov": 32,
+      "maxHfov": 85,
+      "backgroundColor": [0, 0, 0],
+      "hotSpots": [
+        {
+          "pitch": -8,
+          "yaw": 0,
+          "type": "scene",
+          "text": "Forward to Spot 7",
+          "sceneId": "7",
+          "targetYaw": -10,
+          "targetPitch": 0,
+          "cssClass": "sv-hotspot sv-forward"
+        },
+        {
+          "pitch": -16,
+          "yaw": 0,
+          "type": "scene",
+          "text": "Back to Spot 5",
+          "sceneId": "5",
+          "targetYaw": -9,
+          "targetPitch": 0,
+          "cssClass": "sv-hotspot sv-backward"
+        }
+      ]
+    },
+    "7": {
+      "title": "Spot 7",
+      "type": "equirectangular",
+      "panorama": "images/7.jpg",
+      "haov": 204.3,
+      "vaov": 49.9,
+      "vOffset": 0,
+      "minYaw": -102.2,
+      "maxYaw": 102.2,
+      "minPitch": -17,
+      "maxPitch": 17,
+      "pitch": 0,
+      "yaw": -10,
+      "hfov": 66,
+      "minHfov": 32,
+      "maxHfov": 85,
+      "backgroundColor": [0, 0, 0],
+      "hotSpots": [
+        {
+          "pitch": -8,
+          "yaw": -10,
+          "type": "scene",
+          "text": "Forward to Spot 8",
+          "sceneId": "8",
+          "targetYaw": -11,
+          "targetPitch": 0,
+          "cssClass": "sv-hotspot sv-forward"
+        },
+        {
+          "pitch": -16,
+          "yaw": -10,
+          "type": "scene",
+          "text": "Back to Spot 6",
+          "sceneId": "6",
+          "targetYaw": 0,
+          "targetPitch": 0,
+          "cssClass": "sv-hotspot sv-backward"
+        }
+      ]
+    },
+    "8": {
+      "title": "Spot 8",
+      "type": "equirectangular",
+      "panorama": "images/8.jpg",
+      "haov": 154.1,
+      "vaov": 50.6,
+      "vOffset": 0,
+      "minYaw": -77.0,
+      "maxYaw": 77.0,
+      "minPitch": -17,
+      "maxPitch": 17,
+      "pitch": 0,
+      "yaw": -11,
+      "hfov": 66,
+      "minHfov": 32,
+      "maxHfov": 85,
+      "backgroundColor": [0, 0, 0],
+      "hotSpots": [
+        {
+          "pitch": -8,
+          "yaw": -11,
+          "type": "scene",
+          "text": "Forward to Spot 9",
+          "sceneId": "9",
+          "targetYaw": -7,
+          "targetPitch": 0,
+          "cssClass": "sv-hotspot sv-forward"
+        },
+        {
+          "pitch": -16,
+          "yaw": -11,
+          "type": "scene",
+          "text": "Back to Spot 7",
+          "sceneId": "7",
+          "targetYaw": -10,
+          "targetPitch": 0,
+          "cssClass": "sv-hotspot sv-backward"
+        }
+      ]
+    },
+    "9": {
+      "title": "Spot 9",
+      "type": "equirectangular",
+      "panorama": "images/9.jpg",
+      "haov": 177.7,
+      "vaov": 34.6,
+      "vOffset": 0,
+      "minYaw": -88.8,
+      "maxYaw": 88.8,
+      "minPitch": -11,
+      "maxPitch": 11,
+      "pitch": 0,
+      "yaw": -7,
+      "hfov": 52,
+      "minHfov": 30,
+      "maxHfov": 75,
+      "backgroundColor": [0, 0, 0],
+      "hotSpots": [
+        {
+          "pitch": -11.5,
+          "yaw": -7,
+          "type": "scene",
+          "text": "Back to Spot 8",
+          "sceneId": "8",
+          "targetYaw": -11,
+          "targetPitch": 0,
+          "cssClass": "sv-hotspot sv-backward"
+        }
+      ]
+    }
+  }
+}

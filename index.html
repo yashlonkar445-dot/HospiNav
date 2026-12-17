@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HospiNav — 360° Virtual Tour</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/pannellum/2.5.7/pannellum.min.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="tour-shell">
+    <div id="panorama" aria-label="Interactive 360 degree virtual tour"></div>
+
+    <!-- Top-left compact HUD & collapsible spot switcher -->
+    <header class="hud-top-left" aria-label="Tour navigation">
+      <div class="hud-bar">
+        <button id="btn-prev" class="hud-icon-btn" type="button" title="Previous spot" aria-label="Previous spot">
+          &#8249;
+        </button>
+        <span id="spot-label" class="spot-label">Spot 1 of 9</span>
+        <button id="btn-next" class="hud-icon-btn" type="button" title="Next spot" aria-label="Next spot">
+          &#8250;
+        </button>
+        <span class="hud-divider" aria-hidden="true"></span>
+        <button
+          id="switcher-toggle"
+          class="hud-toggle-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="spot-switcher"
+        >
+          Spots <span class="caret" aria-hidden="true">&#9662;</span>
+        </button>
+      </div>
+
+      <nav id="spot-switcher" class="spot-switcher" aria-label="Jump to spot" hidden></nav>
+    </header>
+
+    <!-- Top-right optional coordinate picker (?edit=true) -->
+    <aside class="hud-top-right" aria-label="Coordinate picker tools">
+      <button
+        id="edit-toggle"
+        class="hud-pill-btn"
+        type="button"
+        aria-pressed="false"
+        title="Toggle coordinate picker mode (?edit=true)"
+      >
+        Pick Coords
+      </button>
+
+      <div id="coord-panel" class="coord-panel" hidden>
+        <div class="coord-hint">Click panorama to read pitch &amp; yaw</div>
+        <div id="coord-output" class="coord-output">Pitch: — &nbsp;|&nbsp; Yaw: —</div>
+        <button id="copy-coords" class="coord-copy-btn" type="button" disabled>Copy snippet</button>
+      </div>
+    </aside>
+
+    <div id="error-banner" class="error-banner" role="alert" hidden></div>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pannellum/2.5.7/pannellum.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
